@@ -23,7 +23,7 @@ if (empty($username)) {
 }
 
 // Konfigurácia systému úrovní
-$threshold = 8.0;
+$threshold = 7.0;
 $maxPoints = 14.0;
 
 $levelThresholds = [
@@ -118,8 +118,8 @@ $agePoints = min(6.0, round($months * 0.5, 1));
 // Hviezdičky (0.1 boda za hviezdu, max 5)
 $starsPoints = min(5.0, round($totalStars * 0.1, 1));
 
-// Commity (0.1 boda za commit, max 2)
-$commitsPoints = min(2.0, round($totalCommits * 0.1, 1));
+// Commity (0.1 boda za commit, max 3)
+$commitsPoints = min(3.0, round($totalCommits * 0.1, 1));
 
 // Repozitáre (0.5 boda za repozitár, max 1)
 $repoPoints = min(1.0, round($validReposCount * 0.5, 1));
